@@ -1,1 +1,24 @@
 Helpful Resources (make this into awesome list?)
+
+- Google Drive folder for this channel with notes, readings and code https://drive.google.com/drive/folders/0B53s0-5kaqgQQl9DMTU2WkJGdk0
+- SUL DataOps wiki: https://github.com/sul-dlss/dataOps/wiki
+- books:
+  - Learning Spark. Lightning-Fast Big Data Analysis by Matei Zaharia, Holden Karau, Andy Konwinski, Patrick Wendell (O'Reilly, 2015): http://shop.oreilly.com/product/0636920028512.do
+  - Advanced Analytics with Spark. Patterns for Learning from Data at Scale. 2nd Edition. By Sandy Ryza, Uri Laserson, Josh Wills, Sean Owen (O'Reilly, 2017): http://shop.oreilly.com/product/0636920056591.do
+  - High Performance Spark. Best Practices for Scaling and Optimizing Apache Spark by Holden Karau, Rachel Warren (O'Relly, 2017): https://www.amazon.com/High-Performance-Spark-Practices-Optimizing/dp/1491943203/
+  - Apache Spark 2.x for Java Developers by Sourav Gulati, Sumit Kumar (Packt, 2017): http://shop.oreilly.com/product/9781787126497.do
+  - Mastering Apache Spark 2.x, 2nd Edition. By Romeo Kienzler (Packt, 2017): http://shop.oreilly.com/product/9781786462749.do
+- Tools
+  - Confluent docs (docs for specific Kafka implementation): http://docs.confluent.io/3.2.0/
+  - Spark Fundamentals 1 & 2. Free, self-paced, helpful courses from "Big Data University".  With exercises in Zeppelin notebooks.
+  - https://bigdatauniversity.com/courses/what-is-spark/
+  - https://bigdatauniversity.com/courses/spark-rdd/
+  - Here are two great blog posts about the relationships between RDDs, Dataframes, and Datasets.
+  - https://databricks.com/blog/2016/07/14/a-tale-of-three-apache-spark-apis-rdds-dataframes-and-datasets.html
+  - http://www.agildata.com/apache-spark-2-0-api-improvements-rdd-dataframe-dataset-sql/
+  - Three courses at BerkeleyX
+  - CS105x Introduction to Apache Spark: https://courses.edx.org/courses/course-v1:BerkeleyX+CS105x+1T2016/course/
+  - CS110x Big Data Analysis with Apache Spark: https://courses.edx.org/courses/course-v1:BerkeleyX+CS110x+2T2016/course/
+  - CS120x Distributed Machine Learning with Apache Spark: https://courses.edx.org/courses/course-v1:BerkeleyX+CS120x+2T2016/course/
+  - Apache Spark Fundamentals course at Pluralsight: https://www.pluralsight.com/courses/apache-spark-fundamentals
+  - Scala and Spark for Big Data and Machine Learning course at Udemy: https://www.udemy.com/scala-and-spark-for-big-data-and-machine-learning/
