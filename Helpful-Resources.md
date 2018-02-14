@@ -22,3 +22,4 @@ Helpful Resources (make this into awesome list?)
   - CS120x Distributed Machine Learning with Apache Spark: https://courses.edx.org/courses/course-v1:BerkeleyX+CS120x+2T2016/course/
   - Apache Spark Fundamentals course at Pluralsight: https://www.pluralsight.com/courses/apache-spark-fundamentals
   - Scala and Spark for Big Data and Machine Learning course at Udemy: https://www.udemy.com/scala-and-spark-for-big-data-and-machine-learning/
+  - Spark docs.  Includes instructions for getting quickly set up with a local spark instance, and links to tutorials for getting started.  https://spark.apache.org/docs/latest/
