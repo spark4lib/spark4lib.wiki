@@ -2,7 +2,7 @@
 - **Databricks**:
 - **“Fast data”**: Data processing capabilities that enable handling and responding to "big data" streams in real time.
 - **Hadoop**:
-- **Kafka**:
+- **Kafka**: A platform for publishing and consuming streams of records. Ideal for moving data between system or  transforming records in real-time. https://kafka.apache.org
 - **Kinesis**:
 - **MapReduce**:
   - and when is it useful 
