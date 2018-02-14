@@ -1,1 +1,10 @@
-Glossary of Terms Helpful for SparkInTheDark
+- **“Big data”**:
+- **Databricks**:
+- **Hadoop**:
+- **Kafka**:
+- **Kinesis**:
+- **MapReduce**:
+  - and when is it useful 
+- **Spark**:
+- **Streaming**:
+- **Zeppelin**:
