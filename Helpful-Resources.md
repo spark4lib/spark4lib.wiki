@@ -1,6 +1,7 @@
 Helpful Resources (make this into awesome list?)
 
 - Google Drive folder for this channel with notes, readings and code https://drive.google.com/drive/folders/0B53s0-5kaqgQQl9DMTU2WkJGdk0
+- Code4Lib2018 Spark 101 Workshop https://github.com/spark4lib/code4lib2018
 - SUL DataOps wiki: https://github.com/sul-dlss/dataOps/wiki
 - books:
   - Learning Spark. Lightning-Fast Big Data Analysis by Matei Zaharia, Holden Karau, Andy Konwinski, Patrick Wendell (O'Reilly, 2015): http://shop.oreilly.com/product/0636920028512.do
