@@ -1,5 +1,6 @@
 - **“Big data”**:
 - **Databricks**:
+- **“Fast data”**: Data processing capabilities that enable handling and responding to "big data" streams in real time.
 - **Hadoop**:
 - **Kafka**:
 - **Kinesis**:
