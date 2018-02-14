@@ -6,6 +6,6 @@
 - **Kinesis**:
 - **MapReduce**:
   - and when is it useful 
-- **Spark**:
+- **Spark**: Data processing engine for cluster computing.  Use cases include ETL, batch processing, data integration, streaming, interactive analysis, and machine learning.  APIs for Java, Scala, Python, and R.  Open source. https://spark.apache.org/
 - **Streaming**:
 - **Zeppelin**:
