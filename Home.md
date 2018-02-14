@@ -1,5 +1,5 @@
 # Spark4Lib
-### Data4Lib & Spark4Lib & all that magic stuff (from the Code4Lib SparkintheDark group).
+### Data4Lib & Spark4Lib & Code4Lib SparkintheDark
 
 Resources in this wiki:
 - Notes from various SparkintheDark meetings
