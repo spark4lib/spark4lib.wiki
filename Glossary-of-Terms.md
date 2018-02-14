@@ -8,4 +8,4 @@
   - and when is it useful 
 - **Spark**: Data processing engine for cluster computing.  Use cases include ETL, batch processing, data integration, streaming, interactive analysis, and machine learning.  APIs for Java, Scala, Python, and R.  Open source. https://spark.apache.org/
 - **Streaming**:
-- **Zeppelin**:
+- **Zeppelin**: A web based interpreter (code execution environment) that supports Apache Spark, data visualization and JDBC out of the box. https://zeppelin.apache.org/
