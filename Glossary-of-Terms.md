@@ -3,7 +3,7 @@
 - **“Fast data”**: Data processing capabilities that enable handling and responding to "big data" streams in real time.
 - **Hadoop**:
 - **Kafka**: A platform for publishing and consuming streams of records. Ideal for moving data between system or  transforming records in real-time. https://kafka.apache.org
-- **Kinesis**:
+- **Kinesis**: Amazon Web Services' clone of Kafka.
 - **MapReduce**: The algorithm Google developed to be able to distribute PageRank across a cluster of computers. Has a "Map" phase where every row of the input data is considered one at a time, and a "Reduce" phase where rows mapped to the same key are considered as a set. Generally speaking, many algorithms can be shoehorned into combinations of these primitive steps.
   - and when is it useful TODO
 - **Spark**: Data processing engine for cluster computing.  Use cases include ETL, batch processing, data integration, streaming, interactive analysis, and machine learning.  APIs for Java, Scala, Python, and R.  Open source. https://spark.apache.org/
