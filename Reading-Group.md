@@ -1,3 +1,20 @@
 # Ideas for Readings
 * Martin Kleppmann. _Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems._ O'Reilly Media. 
 * Nathan Marz and James Warren. _Big Data: Principles and best practices of scalable realtime data systems._ Manning Publications.
+
+# Reflection questions
+Here are some questions you can ask yourself as you read to help generate conversation topics.
+
+* What did you find most interesting or helpful?
+
+* What surprised you?
+
+* How does this relate to your own work (past or present)?
+
+* What are the main points?  How would you explain them to a novice?
+
+* Is there anything you don't fully understand?
+
+* Do you find the author's argument or perspective convincing?  What are some potential counter-arguments?
+
+* What would like to ask the author?
