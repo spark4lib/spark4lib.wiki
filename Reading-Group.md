@@ -28,3 +28,6 @@ Here are some questions you can ask yourself as you read to help generate conver
 * Do you find the author's argument or perspective convincing?  What are some potential counter-arguments?
 
 * What would like to ask the author?
+
+# Discussion Notes
+- [Martin Kleppmann, _Designing Data-Intensive Applications_](https://docs.google.com/document/d/1KOixKQTALpjeNtJU_FpH1g9Q6HbmXwFt6jDHybl8q0Q/edit#heading=h.3av7d3owl4)
