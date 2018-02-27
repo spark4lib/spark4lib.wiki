@@ -1,8 +1,18 @@
-## Ideas for Readings
-* Martin Kleppmann. _Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems._ O'Reilly Media. 
+# Repeating time:
+- Every Friday
+- 2 PM Eastern / 11 AM Pacific
+- Persistent Zoom link: https://stanford.zoom.us/j/4167209074 (can change from zoom if something else preferred)
+
+# Calendar
+- 2018.03.01: Chapter 1 of Martin Kleppmann, _Designing Data-Intensive Applications_.
+- 2018.03.08: Chapters 2-3 of Martin Kleppmann, _Designing Data-Intensive Applications_.
+- 2018.03.15: TBD of Martin Kleppmann, _Designing Data-Intensive Applications_
+
+# Ideas for Readings
+* [Martin Kleppmann. _Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems._ O'Reilly Media.](https://dataintensive.net/) 
 * Nathan Marz and James Warren. _Big Data: Principles and best practices of scalable realtime data systems._ Manning Publications.
 
-## Reflection questions
+# Reflection questions
 Here are some questions you can ask yourself as you read to help generate conversation topics.
 
 * What did you find most interesting or helpful?
