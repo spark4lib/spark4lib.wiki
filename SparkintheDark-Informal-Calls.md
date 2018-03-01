@@ -25,7 +25,7 @@ Tuesday November 21st 4 PM Eastern (moved to avoid turkey day) | Corey Harper & 
 Thursday December 21st 4 PM Eastern | Nick Ruest  | WARC processing with Spark | 
 Thursday January 18th, 4 PM Eastern still (Péter okay with time) | Péter Király | Measuring Metadata Quality with Spark. Two use cases: Europeana and MARC21 records. | http://pkiraly.github.io
 Thursday February 15th. |  Cancelled due to Code4Lib conference overlap. Just planning in person meetup. | | 
-Thursday March 1st. | Cole Hudson & Graham Hukill (WSU) | Talk about "Combine", a metadata aggregator and analysis tool for DPLA-bound records, that uses Spark for processing from a Django app via Apache Livy. | https://github.com/WSULib/combine
+Thursday March 1st. | Cole Hudson & Graham Hukill (WSU) | Talk about "Combine", a metadata aggregator and analysis tool for DPLA-bound records, that uses Spark for processing from a Django app via Apache Livy. | [Combine Github project](https://github.com/WSULib/combine)<br>[Notes](https://docs.google.com/document/d/1Nc_WEWg-LgjrJ_lEVCauCwzmHIwBjUWWs-LQSD8yzOY/edit?usp=sharing)
 Thursday April 19th. | Jeff Mixter & Colleagues? (being confirmed)  |  |  | 
 
 
