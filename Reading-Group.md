@@ -4,9 +4,9 @@
 - Persistent Zoom link: https://stanford.zoom.us/j/4167209074 (can change from zoom if something else preferred)
 
 # Calendar
-- 2018.03.01: Chapter 1 of Martin Kleppmann, _Designing Data-Intensive Applications_.
-- 2018.03.08: Chapters 2-3 of Martin Kleppmann, _Designing Data-Intensive Applications_.
-- 2018.03.15: TBD of Martin Kleppmann, _Designing Data-Intensive Applications_
+- 2018.03.02: Chapter 1 of Martin Kleppmann, _Designing Data-Intensive Applications_.
+- 2018.03.09: Chapters 2-3 of Martin Kleppmann, _Designing Data-Intensive Applications_.
+- 2018.03.16: TBD of Martin Kleppmann, _Designing Data-Intensive Applications_
 
 # Ideas for Readings
 * [Martin Kleppmann. _Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems._ O'Reilly Media.](https://dataintensive.net/) 
