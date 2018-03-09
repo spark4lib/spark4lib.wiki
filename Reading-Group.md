@@ -6,9 +6,9 @@
 # Calendar
 - 2018.03.02: Chapter 1 of Martin Kleppmann, _Designing Data-Intensive Applications_.
 - 2018.03.09: Chapters 2-3 of Martin Kleppmann, _Designing Data-Intensive Applications_.
-- 2018.03.16: Chapter 4 of Martin Kleppmann, _Designing Data-Intensive Applications_
-- 2018.03.23: Chapter TBD of Martin Kleppmann, _Designing Data-Intensive Applications_
-- 2018.03.30: Chapter TBD of Martin Kleppmann, _Designing Data-Intensive Applications_
+- 2018.03.16: Chapter 3 (continued) of Martin Kleppmann, _Designing Data-Intensive Applications_
+- 2018.03.23: Chapter 4 of Martin Kleppmann, _Designing Data-Intensive Applications_
+- 2018.03.30: Chapter 5 of Martin Kleppmann, _Designing Data-Intensive Applications_
 
 # Ideas for Readings
 * [Martin Kleppmann. _Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems._ O'Reilly Media.](https://dataintensive.net/) 
