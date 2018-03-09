@@ -1,6 +1,6 @@
 # Repeating time:
 - Every Friday
-- 2 PM Eastern / 11 AM Pacific
+- 3 PM Eastern / 12 PM Pacific
 - Persistent Zoom link: https://stanford.zoom.us/j/4167209074 (can change from zoom if something else preferred)
 
 # Calendar
