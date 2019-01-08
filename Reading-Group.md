@@ -5,7 +5,10 @@
 
 # Calendar
 
+## 2019
 - [2019.01.18: Introduction of Safiya Noble, _Algorithms of Oppression_.](https://docs.google.com/document/d/1KOixKQTALpjeNtJU_FpH1g9Q6HbmXwFt6jDHybl8q0Q/edit#heading=h.2hwq32qb3se5)
+
+## 2018
 - 2018.03.02: Chapter 1 of Martin Kleppmann, _Designing Data-Intensive Applications_.
 - 2018.03.09: Chapters 2-3 of Martin Kleppmann, _Designing Data-Intensive Applications_.
 - 2018.03.16: Chapter 3 (continued) of Martin Kleppmann, _Designing Data-Intensive Applications_
