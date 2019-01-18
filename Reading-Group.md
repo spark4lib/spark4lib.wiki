@@ -1,7 +1,7 @@
 # Repeating time:
 - Every Friday
 - 3 PM Eastern / 12 PM Pacific / 9 PM Central European
-- Persistent Zoom link: https://stanford.zoom.us/j/4167209074
+- Persistent Zoom link: https://dpla.zoom.us/j/372180054
 
 # Calendar
 
