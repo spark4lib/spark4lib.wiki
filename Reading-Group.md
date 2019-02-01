@@ -1,5 +1,5 @@
 # Repeating time:
-- Every Friday
+- Every other Friday
 - 3 PM Eastern / 12 PM Pacific / 9 PM Central European
 - Persistent Zoom link: https://dpla.zoom.us/j/372180054
 
@@ -21,6 +21,7 @@
 * ~[Martin Kleppmann. _Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems._ O'Reilly Media.](https://dataintensive.net/)~
 * [Safiya Noble. Algorithms of Oppression.](https://nyupress.org/books/9781479837243/)
 * Nathan Marz and James Warren. _Big Data: Principles and best practices of scalable realtime data systems._ Manning Publications.
+* [Ethics and Data Science by Mike Loukides, Hilary Mason, DJ Patil](https://www.amazon.com/gp/product/B07GTC8ZN7/)
 
 # Reflection questions
 Here are some questions you can ask yourself as you read to help generate conversation topics.
