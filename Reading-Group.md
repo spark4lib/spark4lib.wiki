@@ -24,6 +24,7 @@
 * [Safiya Noble. Algorithms of Oppression.](https://nyupress.org/books/9781479837243/)
 * Nathan Marz and James Warren. _Big Data: Principles and best practices of scalable realtime data systems._ Manning Publications.
 * [Ethics and Data Science by Mike Loukides, Hilary Mason, DJ Patil](https://www.amazon.com/gp/product/B07GTC8ZN7/)
+* [Hello world : being human in the age of algorithms (Book, 2018)](https://www.worldcat.org/title/hello-world-being-human-in-the-age-of-algorithms/oclc/1047531088)
 
 # Reflection questions
 Here are some questions you can ask yourself as you read to help generate conversation topics.
