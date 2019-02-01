@@ -3,6 +3,13 @@
 - 3 PM Eastern / 12 PM Pacific / 9 PM Central European
 - Persistent Zoom link: https://dpla.zoom.us/j/372180054
 
+# Ideas for Readings
+* ~[Martin Kleppmann. _Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems._ O'Reilly Media.](https://dataintensive.net/)~
+* [Safiya Noble. Algorithms of Oppression.](https://nyupress.org/books/9781479837243/) *in progress*
+* Nathan Marz and James Warren. _Big Data: Principles and best practices of scalable realtime data systems._ Manning Publications.
+* [Ethics and Data Science by Mike Loukides, Hilary Mason, DJ Patil](https://www.amazon.com/gp/product/B07GTC8ZN7/)
+* [Hello world : being human in the age of algorithms (Book, 2018)](https://www.worldcat.org/title/hello-world-being-human-in-the-age-of-algorithms/oclc/1047531088)
+
 # Calendar
 
 ## 2019
@@ -18,13 +25,6 @@
 - 2018.03.30: Chapter 5 of Martin Kleppmann, _Designing Data-Intensive Applications_
 - 2018.04.27: Chapter 7 of Martin Kleppmann, _Designing Data-Intensive Applications_
 - 2018.05.30: Chapter 8 of Martin Kleppmann, _Designing Data-Intensive Applications_
-
-# Ideas for Readings
-* ~[Martin Kleppmann. _Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems._ O'Reilly Media.](https://dataintensive.net/)~
-* [Safiya Noble. Algorithms of Oppression.](https://nyupress.org/books/9781479837243/)
-* Nathan Marz and James Warren. _Big Data: Principles and best practices of scalable realtime data systems._ Manning Publications.
-* [Ethics and Data Science by Mike Loukides, Hilary Mason, DJ Patil](https://www.amazon.com/gp/product/B07GTC8ZN7/)
-* [Hello world : being human in the age of algorithms (Book, 2018)](https://www.worldcat.org/title/hello-world-being-human-in-the-age-of-algorithms/oclc/1047531088)
 
 # Reflection questions
 Here are some questions you can ask yourself as you read to help generate conversation topics.
