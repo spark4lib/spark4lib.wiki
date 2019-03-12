@@ -13,6 +13,8 @@
 # Calendar
 
 ## 2019
+- [2019.03.15: Chapters 5 of Safiya Noble, _Algorithms of Oppression_.](https://docs.google.com/document/d/1KOixKQTALpjeNtJU_FpH1g9Q6HbmXwFt6jDHybl8q0Q/edit#heading=h.1mx4zzu687v2)
+- [2019.03.01: Chapters 3-4 of Safiya Noble, _Algorithms of Oppression_.](https://docs.google.com/document/d/1KOixKQTALpjeNtJU_FpH1g9Q6HbmXwFt6jDHybl8q0Q/edit#heading=h.1ccll35x928a)
 - [2019.02.15: Chapter 2 of Safiya Noble, _Algorithms of Oppression_.](https://docs.google.com/document/d/1KOixKQTALpjeNtJU_FpH1g9Q6HbmXwFt6jDHybl8q0Q/edit#heading=h.58iliim31ts)
 - [2019.02.01: Chapter 1 of Safiya Noble, _Algorithms of Oppression_.](https://docs.google.com/document/d/1KOixKQTALpjeNtJU_FpH1g9Q6HbmXwFt6jDHybl8q0Q/edit#heading=h.d49z32o0el8u)
 - [2019.01.18: Introduction of Safiya Noble, _Algorithms of Oppression_.](https://docs.google.com/document/d/1KOixKQTALpjeNtJU_FpH1g9Q6HbmXwFt6jDHybl8q0Q/edit#heading=h.2hwq32qb3se5)
