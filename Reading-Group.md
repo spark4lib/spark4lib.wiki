@@ -13,6 +13,7 @@
 # Calendar
 
 ## 2019
+- [2019.04.12: Chapter 6, Conclusion & Epilogue of Safiya Noble, _Algorithms of Oppression_.](https://docs.google.com/document/d/1KOixKQTALpjeNtJU_FpH1g9Q6HbmXwFt6jDHybl8q0Q/edit#heading=h.3grva4q2q5op)
 - [2019.03.15: Chapters 5 of Safiya Noble, _Algorithms of Oppression_.](https://docs.google.com/document/d/1KOixKQTALpjeNtJU_FpH1g9Q6HbmXwFt6jDHybl8q0Q/edit#heading=h.1mx4zzu687v2)
 - [2019.03.01: Chapters 3-4 of Safiya Noble, _Algorithms of Oppression_.](https://docs.google.com/document/d/1KOixKQTALpjeNtJU_FpH1g9Q6HbmXwFt6jDHybl8q0Q/edit#heading=h.1ccll35x928a)
 - [2019.02.15: Chapter 2 of Safiya Noble, _Algorithms of Oppression_.](https://docs.google.com/document/d/1KOixKQTALpjeNtJU_FpH1g9Q6HbmXwFt6jDHybl8q0Q/edit#heading=h.58iliim31ts)
